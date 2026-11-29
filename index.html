@@ -1376,6 +1376,72 @@ html[dir="rtl"] .bio-essay p:first-of-type::first-letter {
   .footer-grid { grid-template-columns: 1fr; }
 }
 
+
+/* Documentary Film Trio Band */
+.film-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.film-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease;
+}
+.film-card:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.film-card__thumb {
+  width: 100%;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+}
+.film-card__body {
+  padding: 1.25rem 1.35rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+.film-card__meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.film-card__title {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text);
+}
+.film-card__desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.55;
+}
+.film-card__cta {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+@media (max-width: 900px) {
+  .film-trio { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Mobile 390px overflow guard & Arabic RTL typography fix */
 html { overflow-x: clip; }
 .hero-stage > * { min-width: 0; }
@@ -1420,6 +1486,7 @@ html { overflow-x: clip; }
       <a href="#culture" class="nav-link" data-i18n="nav_culture">Culture</a>
       <a href="#publications" class="nav-link" data-i18n="nav_publications">Works</a>
       <a href="#gallery" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+      <a href="#documentary" class="nav-link">Film</a>
     </div>
 
     <div class="nav-actions">
@@ -1474,6 +1541,7 @@ html { overflow-x: clip; }
   <a href="#accolades" class="mobile-menu__link" data-i18n="nav_accolades">Accolades</a>
   <a href="#publications" class="mobile-menu__link" data-i18n="nav_publications">Works</a>
   <a href="#gallery" class="mobile-menu__link" data-i18n="nav_gallery">Gallery</a>
+  <a href="#documentary" class="mobile-menu__link">Documentary Film (EN / RU / UZ)</a>
 </div>
 
 <!-- 1. HERO — Monumental Asymmetric Museum Stage -->
@@ -1529,6 +1597,49 @@ html { overflow-x: clip; }
 </header>
 
 <main>
+
+<!-- DOCUMENTARY FILM — 3 Dedicated Language Editions with Interactive Transcripts -->
+<section class="band band--sand" id="documentary">
+  <div class="container">
+    <div class="section-head">
+      <h2>The Sun at Work — Documentary Film</h2>
+      <span class="section-head__meta">EN · RU · UZ · 1080P HD</span>
+    </div>
+    <p class="section-intro">A feature-length archival documentary on Academician Giyas Umarov by Sanjar &amp; Sardor Umarov, built exclusively from primary scientific reports (JETP 1949, NASA TT F-16,155, U.S. DOE LBL-8431, NASA CR-168088) and authentic archival photographs. Watch any language edition with clickable chapter timestamps, live synchronized transcript follow-along, and shareable timestamp links.</p>
+
+    <div class="film-trio">
+      <a class="film-card" href="film/">
+        <img class="film-card__thumb" src="assets/img/og-film-en.jpg" alt="The Sun at Work — English documentary edition preview" loading="lazy">
+        <div class="film-card__body">
+          <span class="film-card__meta">English Edition · 30:09</span>
+          <div class="film-card__title">The Sun at Work</div>
+          <p class="film-card__desc">Full English narration with 23 clickable chapter timestamps, live synchronized transcript, and shareable deep links.</p>
+          <span class="film-card__cta">Watch English Edition →</span>
+        </div>
+      </a>
+
+      <a class="film-card" href="ru/film/">
+        <img class="film-card__thumb" src="assets/img/og-film-ru.jpg" alt="Солнце на службе людям — Русская версия документального фильма" loading="lazy">
+        <div class="film-card__body">
+          <span class="film-card__meta">Русская версия · 32:29</span>
+          <div class="film-card__title">Солнце на службе людям</div>
+          <p class="film-card__desc">Полная русская версия фильма с 23 таймкодами, синхронной расшифровкой текста и архивными источниками.</p>
+          <span class="film-card__cta">Смотреть на русском →</span>
+        </div>
+      </a>
+
+      <a class="film-card" href="uz/film/">
+        <img class="film-card__thumb" src="assets/img/og-film-uz.jpg" alt="Quyosh inson xizmatida — Oʻzbekcha hujjatli film" loading="lazy">
+        <div class="film-card__body">
+          <span class="film-card__meta">Oʻzbekcha nashr · 35:28</span>
+          <div class="film-card__title">Quyosh inson xizmatida</div>
+          <p class="film-card__desc">Oʻzbek tilidagi toʻliq hujjatli film — 23 ta bob vaqt belgilari, sinxron matn va ulashish havolasi bilan.</p>
+          <span class="film-card__cta">Oʻzbekcha tomosha qilish →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- 2. BIOGRAPHY — Asymmetric Magazine Spread + Sticky Ruled Dossier -->
 <section class="band band--travertine" id="biography">
@@ -1620,17 +1731,17 @@ html { overflow-x: clip; }
 
     <div class="plate-pair">
       <figure class="plate-figure">
-        <img src="assets/img/editorial/science_beta_decay.webp" alt="Editorial scientific illustration of Bismuth-210 beta decay and neutrino energy balance" loading="lazy">
+        <img src="assets/img/neutrino/jetp-article-p1138-1139.jpg" alt="Original 1949 JETP pages 1138-1139 showing the experimental RaE beta-spectrum plots by Zavelsky, Umarov and Matushevsky" loading="lazy">
         <figcaption>
-          <span>Beta-decay spectroscopy of Radium-E (Bi-210) — Zavelsky, Umarov &amp; Matushevsky (ZhETF, 1949)</span>
-          <span class="plate-figure__tag">Editorial Illustration</span>
+          <span>Original 1949 JETP publication (pp. 1138–1139, Figs. 3 &amp; 5): experimental RaE β-spectrum decomposition by Zavelsky, Umarov &amp; Matushevsky.</span>
+          <span class="plate-figure__tag">Primary Archive · JETP 1949</span>
         </figcaption>
       </figure>
       <figure class="plate-figure">
-        <img src="assets/img/editorial/expansion_valve_1959.webp" alt="Editorial scientific illustration of the 1959 fast electrodynamic membrane valve" loading="lazy">
+        <img src="assets/img/archive/kurchatov-tokamak-t1-1958.webp" alt="Archival 1958 photograph of the Tokamak T-1 plasma installation at the Kurchatov Institute of Atomic Energy in Moscow" loading="lazy">
         <figcaption>
-          <span>Fast electrodynamic membrane valve (~10 μs pulsed injection) — Author's Certificate № 128243 (1959)</span>
-          <span class="plate-figure__tag">Editorial Illustration</span>
+          <span>Tokamak T-1 at the Kurchatov Institute, Moscow (1958) — the controlled fusion program from which Kurchatov dispatched plasma equipment to Umarov in Tashkent.</span>
+          <span class="plate-figure__tag">Archival Photo · 1958</span>
         </figcaption>
       </figure>
     </div>
@@ -1701,8 +1812,8 @@ html { overflow-x: clip; }
 
     <div class="split-exhibit">
       <figure class="split-exhibit__media">
-        <img src="assets/img/editorial/expansion_ates_diagram.webp" alt="Geological cutaway of seasonal Aquifer Thermal Energy Storage" loading="lazy">
-        <figcaption>Seasonal heat storage: summer charging of porous sandy-gravel aquifers and winter recovery — Rabbimov, Umarov &amp; Zakhidov (1971).</figcaption>
+        <img src="assets/img/archive/doe-lbl8431-p32-doublet.webp" alt="Official 1978 U.S. Department of Energy LBL-8431 Figure 2 engineering schematic of Heat Storage Well doublet operation" loading="lazy">
+        <figcaption>Official U.S. Department of Energy engineering schematic — Heat Storage Well doublet operation (LBL-8431, May 1978, p. 32), citing Rabbimov, Umarov &amp; Zakhidov (1971).</figcaption>
       </figure>
 
       <div>
@@ -1726,8 +1837,8 @@ html { overflow-x: clip; }
 
     <div class="split-exhibit split-exhibit--reverse">
       <figure class="split-exhibit__media">
-        <img src="assets/img/editorial/expansion_stirling_diagram.webp" alt="Precision mechanical cutaway of a solar Dish-Stirling heat engine" loading="lazy">
-        <figcaption>Solar Dish-Stirling converter cutaway — eight Umarov-coauthored papers (1972–1978) indexed in NASA CR-168088 (1983).</figcaption>
+        <img src="assets/img/archive/nasa-cr168088-fig29-schematic.webp" alt="Official 1983 NASA CR-168088 Figure 2-9 Stirling engine engineering cutaway schematic" loading="lazy">
+        <figcaption>Official DOE/NASA Stirling Engine Design Manual engineering cutaway (NASA CR-168088, Jan 1983, Fig. 2-9) — indexing 12 Umarov-coauthored solar Stirling papers.</figcaption>
       </figure>
 
       <div>

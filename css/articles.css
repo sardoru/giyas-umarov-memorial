@@ -426,7 +426,8 @@ blockquote {
 
 /* Archival Scans & Bust Plates */
 .article-scans { margin: 2.25rem 0; }
-.article-scans__grid { display: flex; flex-direction: column; gap: 1.75rem; }
+.article-scans__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+@media (max-width: 720px) { .article-scans__grid { grid-template-columns: minmax(0, 1fr); } }
 .article-scans__item {
   border: 1px solid var(--border);
   padding: 10px;
