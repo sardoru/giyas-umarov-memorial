@@ -82,15 +82,21 @@ Offered a prestigious position in Moscow, the newly minted scientist made the de
 
 ### 1957 — JINR Dubna
 
-He organized a group of Uzbek scientists at the Joint Institute for Nuclear Research (JINR) in Dubna — the "Soviet CERN." There he developed a beta-spectrograph on a permanent magnet, work that would lead to his first monograph.
+He organized a group of young Uzbek scientists (including A. Abdurazakov, T. Islamov, and F. Mukhtasimov) at the Joint Institute for Nuclear Research (JINR) in Dubna — the "Soviet CERN." In 1957 he designed and installed a beta-spectrograph on a permanent magnet, pioneering experimental methods in spectral analysis of unstable nuclei and leading to his 1970 monograph.
 
-### 1958 — The Kurchatov Connection
+### 1958–1967 — Kurchatov's High-Temperature Plasma Program
 
-Under the direction of Igor Vasilyevich Kurchatov, the father of the Soviet atomic program, Umarov organized a plasma laboratory at the Physical-Technical Institute in Tashkent. Kurchatov personally arranged for two railway wagons of equipment to be sent from Moscow — an extraordinary gesture of support for frontier science in Central Asia.
+After noticing Umarov's nuclear physics and beta-spectrograph papers, Academician Igor Vasilyevich Kurchatov received him at his Moscow home and opened the controlled thermonuclear fusion laboratories of the Institute of Atomic Energy to him. When Umarov wished to continue the research in Tashkent, Kurchatov personally ordered unique equipment sent from Moscow, enabling Umarov to establish a high-temperature plasma laboratory at FTI Tashkent in 1958.
 
-### 1963 — Founding the Helio Department
+Documented plasma physics results include:
+- Fast-acting electrodynamic membrane valve (Author's Certificate № 128243, filed August 1, 1959) reducing opening time from 200–300 to ~10 microseconds (published in Pribory i Tekhnika Eksperimenta, 1961; Izvestiya AN UzSSR, 1963).
+- Injection of colliding plasma bunches (plasmoids) into a transverse magnetic field, forming a current-carrying plasma ring whose damped oscillations convert kinetic energy into heat inside a magnetic trap.
+- Co-authored papers with G. M. Avakyants and S. A. Azimov (1960) and Ya. P. Kotov (1962), and dissertations by students A. K. Alimov (1968) and V. S. Trukhov (1969).
+- Following Kurchatov's death on February 7, 1960, the thermonuclear branch was curtailed, though Umarov's group continued publishing applied plasma physics studies through 1967. Umarov honored Kurchatov in Sovet O'zbekistoni (1973) and Volume 6 of the Uzbek Soviet Encyclopedia (1975).
 
-Umarov made a dramatic pivot — from nuclear physics to the science of the sun. He recognized that Uzbekistan, blessed with over 300 days of sunshine per year, held the key to a different kind of energy revolution. He founded the Helio Department at the Physical-Technical Institute, comprising four laboratories and a design bureau, and began transforming Tashkent into what colleagues called "the Mecca of heliotechnicians."
+### 1963 — Founding the Helio Department, Regional Heliopolygons & Karaul-Bazar Factory
+
+Umarov made a decisive pivot from nuclear physics to solar energy. He founded the Helio Department at the Physical-Technical Institute (four laboratories and a design bureau) and organized the first Heliopolygon in the early 1960s, turning Tashkent into "the Mecca of heliotechnicians." His students later established regional heliopolygons in Bukhara (Prof. B. Ochilov) and Karshi (Prof. A. Vardiashvili). On his initiative in the early 1970s, the world's first factory dedicated to manufacturing solar installations was built in Karaul-Bazar (Bukhara region).
 
 ### 1965 — Founding Heliotechnika Journal
 
@@ -128,7 +134,14 @@ The Large Solar Furnace was completed near the village of Parkent outside Tashke
 
 ### 1988 — Final Work
 
-Umarov's last scientific work was an article on methods of maintaining stable plasma equilibrium in a tokamak — bringing his career full circle from nuclear physics to fusion energy. He died in Tashkent in 1988.
+Umarov's last scientific work was an article on methods of maintaining stable plasma equilibrium in a tokamak — bringing his career full circle from nuclear physics to fusion energy. He died in Tashkent in December 1988 (inscribed 25.12.1921 – 21.12.1988 on the 2021 Parkent bust monument).
+
+### 2021 — Centenary Memorialization in Parkent
+
+To mark the 100th anniversary of his birth in 2021:
+- On May 21, 2021, the Institute of the Sun in Parkent hosted the conference "Renewable Energy Sources" dedicated to Umarov's centenary, connecting his scientific school to Uzbekistan's goal of reaching 25% renewable electricity generation by 2030.
+- The road leading to the Large Solar Furnace in Parkent was officially named after Giyas Umarov, and a bust monument was erected there.
+- Anatoly Ershov's 1996 biography was republished in Uzbek as "Қуёшга интилган Ғиёс Умаров" (Tashkent, 2021).
 
 ---
 
@@ -155,7 +168,7 @@ The catastrophic shrinking of the Aral Sea — one of the greatest environmental
 
 ### The Suzani Connection
 
-In Uzbek culture, the suzani is an ancient embroidered textile whose cosmic motifs — suns, planets, moons, and spirals — represent the concept of falak (the sky). The Umarov family suzani features a large sun at its center. According to legend, the first "sun and moon" suzani was created by the bride of a student of Mirzo Ulugbek, the great 15th-century astronomer-king of Samarkand.
+In Uzbek culture, the suzani is an ancient embroidered textile whose cosmic motifs — suns, planets, moons, and spirals — represent the concept of falak (the sky). The Umarov family heirloom suzani features a large sun at its center surrounded by smaller discs with spiral patterns along "orbits." According to legend, the first "sun and moon" suzani was embroidered by the bride of a student of Abu Rayhan al-Biruni (also linked in local tradition to Ulugbek's astronomical school), who saw a solar-system diagram in her beloved's study and represented planetary rotation with spirals — inspiring Umarov's renewed reading of Biruni and Copernicus.
 
 ### Nabira Shamsieva
 
@@ -163,7 +176,7 @@ Umarov's wife was Nabira Shamsieva, whose family name derives from Shams — the
 
 ### Biruni, Copernicus, and Modern Science
 
-In 1973, Umarov published "Biruni, Copernicus, and Modern Science," exploring the intellectual lineage from the great Central Asian polymath Abu Rayhan al-Biruni through Copernicus to the modern understanding of the cosmos. Later translated into English as "At the Crossroads of the Millennium" (2001).
+In 1973, Umarov published "Biruni, Copernicus, and Modern Science," exploring the intellectual lineage from the great Central Asian polymath Abu Rayhan al-Biruni through Copernicus to modern science. Published in the United States in 2001 together with Anatoly Ershov's biography under the title "At the Crossroads of Millennia," it honored UNESCO's 1000th anniversary of Biruni and 500th anniversary of Copernicus.
 
 ---
 
@@ -232,10 +245,10 @@ All available at https://giyas-umarov.com/assets/docs/
 
 ## Site Structure
 
-- Homepage: https://giyas-umarov.com/ (8 languages via JS i18n)
+- Homepage: https://giyas-umarov.com/ (13 languages via JS i18n)
 - Articles (English): /articles/{nuclear-physics,neutrino,heliotechnology,aquifer-thermal-storage,stirling-engines,agricultural-solar,scientific-legacy,publications}.html
-- Translations: /{ru,uz,fr,es,ko,ja,zh}/articles/ (same 8 article slugs per language)
-- 65 pages total: 1 homepage + 64 article pages (8 articles x 8 languages)
+- Translations: /{ru,uz,fr,es,ko,ja,zh,hi,ar,id,ms,de}/articles/ (same 8 article slugs per language)
+- 105 pages total: 1 homepage + 104 article pages (8 articles x 13 languages)
 
 ## Family Context
 

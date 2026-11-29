@@ -4,8 +4,8 @@
     "name": "Giyas Umarov Memorial",
     "url": "https://giyas-umarov.com",
     "description": "Multilingual memorial website for Academician Giyas Yakubovich Umarov (1921-1988), Central Asian nuclear physicist, founder of heliotechnology in Uzbekistan, creator of the Large Solar Furnace in Tashkent, and pioneer of aquifer thermal energy storage (ATES).",
-    "languages": ["en", "ru", "uz", "fr", "es", "ko", "ja", "zh"],
-    "total_pages": 65,
+    "languages": ["en", "ru", "uz", "fr", "es", "ko", "ja", "zh", "hi", "ar", "id", "ms", "de"],
+    "total_pages": 105,
     "llms_txt": "https://giyas-umarov.com/llms.txt",
     "llms_full_txt": "https://giyas-umarov.com/llms-full.txt",
     "sitemap": "https://giyas-umarov.com/sitemap.xml"
@@ -60,9 +60,19 @@
       "description": "Defended dissertation at Moscow State University, debated Lev Landau on neutrino mass. Council voted unanimously (43-0) in his favor."
     },
     {
+      "year": 1957,
+      "title": "JINR Dubna Uzbek group & beta-spectrograph",
+      "description": "Organized young Uzbek physicists (A. Abdurazakov, T. Islamov, F. Mukhtasimov) at JINR Dubna and installed permanent-magnet beta-spectrograph."
+    },
+    {
+      "year": 1958,
+      "title": "High-temperature plasma laboratory under Kurchatov",
+      "description": "Established Tashkent plasma lab with equipment ordered by I.V. Kurchatov; patented 10-microsecond electrodynamic membrane valve (Author's Certificate № 128243, Aug 1, 1959) and studied plasmoids in transverse magnetic fields."
+    },
+    {
       "year": 1963,
       "title": "Founded heliotechnology in Uzbekistan",
-      "description": "Created the Helio Department at FTI Tashkent with 4 laboratories and a design bureau."
+      "description": "Created the Helio Department at FTI Tashkent with 4 laboratories, a design bureau, and first Heliopolygon (later expanded by students to Bukhara under Prof. B. Ochilov and Karshi under Prof. A. Vardiashvili, plus the early-1970s Karaul-Bazar solar installations factory)."
     },
     {
       "year": 1965,
@@ -83,6 +93,11 @@
       "year": 1987,
       "title": "Large Solar Furnace completed",
       "description": "1 MW concentrating solar facility near Tashkent — one of only two of its kind in the world."
+    },
+    {
+      "year": 2021,
+      "title": "Centenary Memorialization in Parkent",
+      "description": "For his 100th anniversary, the Institute of the Sun hosted a May 21, 2021 renewable energy conference, the road to the Large Solar Furnace in Parkent was named Giyas Umarov Road, and his bust monument (25.12.1921 - 21.12.1988) was erected there."
     }
   ],
   "articles": [

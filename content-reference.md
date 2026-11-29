@@ -2,7 +2,8 @@
 
 ## Key Biographical Facts
 - **Full name:** Giyas Yakubovich Umarov (Гияс Якубович Умаров)
-- **Born:** December 25 (year not specified on site, but likely ~1920s based on 1946 grad school + "100th anniversary" reference suggesting ~1925-1926)
+- **Born:** December 25, 1921 (Tashkent, Uzbekistan)
+- **Died:** December 21, 1988 (inscribed `25.12.1921 – 21.12.1988` on 2021 Parkent bust monument)
 - **Native of:** Tashkent, Uzbekistan
 - **Wife:** Nabira Shamsieva (Шамсиева) — name means "Sun" (Shams)
 - **Title:** Academician, Professor
@@ -18,9 +19,9 @@
 3. **1949:** Offered prestigious Moscow position. Said no. Returned to Tashkent to build family and scientific capacity.
 4. **1950s:** First to teach advanced physics in Uzbek language at Central Asian Polytechnic Institute.
 5. **1954:** At All-Union Conference, proposed tower-type solar power plant with heliostat field (now widely used).
-6. **1957:** Organized Uzbek scientists group at JINR Dubna ("Soviet CERN"). Developed beta-spectrograph on permanent magnet.
-7. **1958:** Organized plasma laboratory at Physico-Technical Institute, Tashkent, under direction of I.V. Kurchatov. Kurchatov sent two wagons of equipment.
-8. **1960s:** Organized first Heliopolygon at Physical-Technical Institute. Tashkent became "Mecca of Heliotechnicians."
+6. **1957:** Organized Uzbek scientists group at JINR Dubna ("Soviet CERN") — including A. Abdurazakov, T. Islamov, F. Mukhtasimov. Developed permanent-magnet beta-spectrograph.
+7. **1958–1967:** Received by I.V. Kurchatov at his Moscow home and toured Moscow fusion labs (per Ershov's biography); established high-temperature plasma laboratory at FTI Tashkent (1958) with equipment sent from Moscow. Filed Author's Certificate № 128243 (Aug 1, 1959) for 10 μs electrodynamic membrane valve (vs 200–300 μs); studied plasmoids/current-carrying plasma rings; published with Avakyants/Azimov (1960) & Kotov (1962); students A.K. Alimov (1968) & V.S. Trukhov (1969). Following Kurchatov's death (Feb 7, 1960), controlled fusion was curtailed while applied plasma works continued through 1967. Honored Kurchatov in *Sovet O'zbekistoni* (1973) & *Uzbek Soviet Encyclopedia* vol. 6 (1975).
+8. **1960s–1970s:** Organized first Heliopolygon at FTI Tashkent ("Mecca of Heliotechnicians"); students founded regional heliopolygons in Bukhara (Prof. B. Ochilov) and Karshi (Prof. A. Vardiashvili). Initiated world's first solar-installations manufacturing factory in Karaul-Bazar, Bukhara region (early 1970s).
 9. **1963:** Shifted fully to heliotechnology. Founded Helio Department (4 labs + design bureau) at FTI. Founded journal "Heliotechnika" (still republished in US by Springer as "Applied Solar Energy").
 10. **1973:** Participated in UNESCO symposium "The Sun at the Service of Humanity" in Paris. Visited Solar Furnace in Odeillo, France. Published "Biruni, Copernicus, and Modern Science."
 11. **1975:** Demonstrated Solar Furnace principle to V.A. Kirillin (Chairman, State Committee for Science and Technology). Presented to Military-Industrial Commission chaired by D.F. Ustinov (future Defense Minister). ON HIS BIRTHDAY Dec 25!
@@ -29,7 +30,8 @@
 14. **1987:** Large Solar Furnace built (under Azimov S.A.'s leadership).
 15. **1988:** Patented device for selecting heated irrigation water from upper reservoir layers.
 16. **Late life:** Actively participated in Aral Sea rescue. Addressed Gorbachev. Member of restoration committee.
-17. **Last work:** Article on methods of maintaining stable plasma equilibrium in a tokamak. "A man who dreamed of using the power of plasma and the Sun to improve people's lives."
+17. **Last work (1988):** Article on methods of maintaining stable plasma equilibrium in a tokamak. "A man who dreamed of using the power of plasma and the Sun to improve people's lives."
+18. **2021 Centenary (Parkent):** May 21, 2021 "Renewable Energy Sources" conference at the Institute of the Sun (linked to Uzbekistan's 25% renewables by 2030 target); road leading to the Large Solar Furnace in Parkent named Giyas Umarov Road; bust monument erected (`gallery/parkent-bust-2021.jpg`); Uzbek centenary edition of Anatoly Ershov's biography (*Қуёшга интилган Ғиёс Умаров*, Tashkent, 2021) published.
 
 ## Famous Quotes About Him
 - Prof. Daniel Alpert (USA, Davos 1990): "His research was 50-60 years ahead of its time, and now we see how his bold ideas are being realized. Therefore, we all consider him our mentor."

@@ -67,7 +67,7 @@ giyas-umarov.com/
 - **8 in-depth articles** — Nuclear physics, the 1949 neutrino paper, heliotechnology, ATES, Stirling engines, solar agriculture, scientific legacy, publications
 - **Dark/light mode** — Persisted via localStorage across all pages
 - **Fully responsive** — Hamburger menu on mobile, compact language dropdown with country flags
-- **Photo gallery** — 18 historical photographs with notable figures (Keldysh, Kapitsa, Paton, Kirillin, U.S. Senate delegation)
+- **Photo gallery** — 20 historical & memorial photographs (including Keldysh, Kapitsa, Paton, Kirillin, U.S. Senate delegation, and the 2021 Parkent bust monument)
 - **Primary source scans** — Original 1949 JETP article with click-to-zoom lightbox
 - **PDF source documents** — LBL workshop proceedings, NASA reports, U.S. military technical report ADA357675
 - **Scroll animations** — IntersectionObserver-based reveal effects
@@ -109,14 +109,15 @@ Every page includes professional SEO optimization:
 | Achievement | Details |
 |---|---|
 | **First nuclear physicist from Uzbekistan** | Defended dissertation at Moscow State University (1949), debated Landau on neutrino mass |
-| **Founded heliotechnology in Uzbekistan** | Created the Helio Department, 4 laboratories, and a design bureau |
-| **Large Solar Furnace** | 1 MW concentrating solar facility near Tashkent — one of two in the world |
+| **JINR Dubna & Kurchatov plasma lab** | Organized Uzbek team at JINR Dubna (1957: A. Abdurazakov, T. Islamov, F. Mukhtasimov); established Tashkent plasma lab under I.V. Kurchatov (1958); patented 10 μs electrodynamic membrane valve (Author's Certificate № 128243, 1959) |
+| **Founded heliotechnology in Uzbekistan** | Created the Helio Department (4 labs + design bureau), first Heliopolygon (expanded by students to Bukhara under Prof. B. Ochilov and Karshi under Prof. A. Vardiashvili), and initiated the world's first solar-installations factory in Karaul-Bazar (early 1970s) |
+| **Large Solar Furnace** | 1 MW concentrating solar facility near Parkent, Tashkent — one of two of its kind in the world |
 | **Heliotechnika journal** | Founded the premier Soviet solar energy journal (now Springer's *Applied Solar Energy*) |
 | **ATES pioneer** | 1971 paper cited by Lawrence Berkeley Lab as the starting point for aquifer thermal storage |
 | **Stirling engine research** | 8 papers (1972–1978) anticipating modern dish-Stirling solar systems |
 | **54 dissertations supervised** | Trained generations of Central Asian scientists |
-| **250+ publications, 31 patents** | Across nuclear physics, solar energy, agriculture, and thermal storage |
-| **International recognition** | UNESCO Paris 1973, cited alongside 13 Nobel laureates (Zeldovich & Khlopov, 1981), praised at Davos 1990 |
+| **250+ publications, 31 patents** | Across nuclear physics, plasma physics, solar energy, agriculture, and thermal storage |
+| **International & centenary recognition** | UNESCO Paris 1973, cited alongside 13 Nobel laureates (Zeldovich & Khlopov, 1981), praised at Davos 1990; 2021 centenary honored with Parkent conference, Giyas Umarov Road to the Large Solar Furnace, and Parkent bust monument |
 
 ## Career Timeline
 
@@ -124,16 +125,19 @@ Every page includes professional SEO optimization:
 |---|---|
 | 1946 | Studies at the Radium Institute, Leningrad (accepted by Academician Vavilov) |
 | 1949 | First Uzbek candidate of sciences in nuclear physics; debates Landau; returns to Tashkent |
-| 1957 | Organizes Uzbek scientists at JINR Dubna; develops beta-spectrograph |
-| 1958 | Establishes plasma laboratory in Tashkent under Kurchatov's direction |
+| 1957 | Organizes Uzbek scientists at JINR Dubna (A. Abdurazakov, T. Islamov, F. Mukhtasimov); builds permanent-magnet beta-spectrograph |
+| 1958–1967 | Establishes high-temperature plasma lab in Tashkent under I.V. Kurchatov; patents 10 μs electrodynamic membrane valve (№ 128243, Aug 1, 1959); studies plasmoids & applied plasma physics through 1967 |
+| 1960s | Organizes first Heliopolygon at FTI Tashkent; students establish regional heliopolygons in Bukhara (Prof. B. Ochilov) and Karshi (Prof. A. Vardiashvili) |
 | 1963 | Pivots to solar energy; founds Helio Department at FTI Tashkent |
 | 1965 | Founds *Heliotechnika* journal |
+| Early 1970s | Initiates world's first factory for manufacturing solar installations in Karaul-Bazar (Bukhara region) |
 | 1971 | Publishes foundational ATES paper in *Geliotekhnika* |
-| 1973 | Represents USSR at UNESCO "The Sun at the Service of Humanity" in Paris |
+| 1973 | Represents USSR at UNESCO "The Sun at the Service of Humanity" in Paris; publishes *Biruni, Copernicus, and Modern Science* (reissued in the US in 2001 as *At the Crossroads of Millennia*) |
 | 1975 | Demonstrates solar furnace to V.A. Kirillin and the Military-Industrial Commission |
 | 1976 | CPSU resolution to build the Large Solar Furnace |
-| 1987 | Large Solar Furnace completed near Tashkent |
-| 1988 | Final work on plasma equilibrium in tokamak; dies in Tashkent |
+| 1987 | Large Solar Furnace completed near Parkent, Tashkent |
+| 1988 | Final work on plasma equilibrium in tokamak; dies in Tashkent (21.12.1988 per Parkent monument) |
+| 2021 | 100th anniversary: May 21 conference at the Institute of the Sun (Parkent), road to the Large Solar Furnace named Giyas Umarov Road, bust monument erected, and Uzbek centenary edition of Anatoly Ershov's biography (*Қуёшга интилган Ғиёс Умаров*) published |
 
 ## Tech Stack
 

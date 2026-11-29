@@ -3,14 +3,14 @@
 > Memorial website for Academician Giyas Yakubovich Umarov (1921-1988), Central Asian nuclear physicist, founder of heliotechnology in Uzbekistan, creator of the Large Solar Furnace in Tashkent, and pioneer of aquifer thermal energy storage (ATES).
 
 Website: https://giyas-umarov.com
-Languages: English, Russian, Uzbek, French, Spanish, Korean, Japanese, Mandarin Chinese
+Languages: English, Russian, Uzbek, French, Spanish, Korean, Japanese, Mandarin Chinese, Hindi, Arabic, Indonesian, Malay, German
 
 ## Person
 
 - Full name: Giyas Yakubovich Umarov
 - Russian: Гияс Якубович Умаров
 - Born: December 25, 1921, Tashkent, Uzbek SSR
-- Died: 1988, Tashkent
+- Died: December 21, 1988, Tashkent (inscribed on 2021 Parkent bust monument)
 - Nationality: Soviet / Uzbekistani
 - Fields: Nuclear Physics, Heliotechnology (Solar Energy Science)
 - Institutions: Radium Institute (Leningrad), JINR Dubna, Physical-Technical Institute (Tashkent), Academy of Sciences of the Uzbek SSR
@@ -22,7 +22,9 @@ Languages: English, Russian, Uzbek, French, Spanish, Korean, Japanese, Mandarin 
 
 - First candidate of sciences in nuclear physics from Uzbekistan (1949)
 - Debated Lev Landau on neutrino mass at Moscow State University (1949) — history vindicated Umarov
-- Founded the Helio Department at the Physical-Technical Institute, Tashkent (1963)
+- Organized Uzbek nuclear physics group at JINR Dubna (A. Abdurazakov, T. Islamov, F. Mukhtasimov) and built permanent-magnet beta-spectrograph (1957)
+- Established Tashkent high-temperature plasma laboratory under I. V. Kurchatov (1958); patented 10-microsecond electrodynamic membrane valve (Author's Certificate № 128243, Aug 1, 1959) and investigated plasma bunches/rings in transverse magnetic fields (applied plasma papers through 1967)
+- Founded the Helio Department at the Physical-Technical Institute, Tashkent (1963), first Heliopolygon (with student-founded regional heliopolygons in Bukhara under Prof. B. Ochilov and Karshi under Prof. A. Vardiashvili), and initiated the world's first solar-installations factory in Karaul-Bazar, Bukhara region (early 1970s)
 - Founded the journal Heliotechnika, now published by Springer as Applied Solar Energy (1965)
 - Published foundational ATES paper cited by Lawrence Berkeley Lab as the starting point for the field (1971)
 - Published 8 papers on Stirling engine optimization for solar drive (1972-1978)
@@ -30,6 +32,7 @@ Languages: English, Russian, Uzbek, French, Spanish, Korean, Japanese, Mandarin 
 - Championed construction of the Large Solar Furnace near Tashkent, completed 1987
 - Cited alongside 13 Nobel laureates in Zeldovich & Khlopov (1981)
 - Praised at Davos (1990) as a scientist whose research was "50-60 years ahead of its time"
+- Honored for his 2021 centenary: May 21, 2021 conference at the Institute of the Sun (Parkent), Giyas Umarov Road leading to the Large Solar Furnace, Parkent bust monument, and Uzbek centenary edition of Anatoly Ershov's biography (Қуёшга интилган Ғиёс Умаров, Tashkent, 2021)
 
 ## Articles
 
