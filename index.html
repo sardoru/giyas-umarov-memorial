@@ -1638,7 +1638,7 @@ html { overflow-x: clip; }
             </span>
             <span class="hero-film-cta__copy">
               <span class="hero-film-cta__label" id="heroFilmLabel">Watch the Documentary</span>
-              <span class="hero-film-cta__meta" id="heroFilmMeta">The Sun at Work · 30:29 · EN · RU · UZ</span>
+              <span class="hero-film-cta__meta" id="heroFilmMeta">The Sun at Work · 31:28 · EN · RU · UZ</span>
             </span>
             <svg class="hero-film-cta__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
@@ -1692,31 +1692,31 @@ html { overflow-x: clip; }
 
     <div class="film-trio">
       <a class="film-card" href="film/">
-        <img class="film-card__thumb" src="assets/img/og-film-en.jpg?v=2" alt="The Sun at Work — English documentary edition preview" loading="lazy">
+        <img class="film-card__thumb" src="assets/img/og-film-en.jpg?v=3" alt="The Sun at Work — English documentary edition preview" loading="lazy">
         <div class="film-card__body">
-          <span class="film-card__meta">English Edition · 30:29</span>
+          <span class="film-card__meta">English Edition · 31:28</span>
           <div class="film-card__title">The Sun at Work</div>
-          <p class="film-card__desc">Full English narration with 24 clickable chapter timestamps, live synchronized transcript, and shareable deep links.</p>
+          <p class="film-card__desc">Full English narration with 23 clickable chapter timestamps, live synchronized transcript, and shareable deep links.</p>
           <span class="film-card__cta">Watch English Edition →</span>
         </div>
       </a>
 
       <a class="film-card" href="ru/film/">
-        <img class="film-card__thumb" src="assets/img/og-film-ru.jpg?v=2" alt="Солнце на службе людям — Русская версия документального фильма" loading="lazy">
+        <img class="film-card__thumb" src="assets/img/og-film-ru.jpg?v=3" alt="Солнце на службе человечества — Русская версия документального фильма" loading="lazy">
         <div class="film-card__body">
-          <span class="film-card__meta">Русская версия · 32:49</span>
-          <div class="film-card__title">Солнце на службе людям</div>
-          <p class="film-card__desc">Полная русская версия фильма с 24 таймкодами, синхронной расшифровкой текста и архивными источниками.</p>
+          <span class="film-card__meta">Русская версия · 33:50</span>
+          <div class="film-card__title">Солнце на службе человечества</div>
+          <p class="film-card__desc">Полная русская версия фильма с 23 таймкодами, синхронной расшифровкой текста и архивными источниками.</p>
           <span class="film-card__cta">Смотреть на русском →</span>
         </div>
       </a>
 
       <a class="film-card" href="uz/film/">
-        <img class="film-card__thumb" src="assets/img/og-film-uz.jpg?v=2" alt="Quyosh inson xizmatida — Oʻzbekcha hujjatli film" loading="lazy">
+        <img class="film-card__thumb" src="assets/img/og-film-uz.jpg?v=3" alt="Quyosh inson xizmatida — Oʻzbekcha hujjatli film" loading="lazy">
         <div class="film-card__body">
-          <span class="film-card__meta">Oʻzbekcha nashr · 35:48</span>
+          <span class="film-card__meta">Oʻzbekcha nashr · 36:50</span>
           <div class="film-card__title">Quyosh inson xizmatida</div>
-          <p class="film-card__desc">Oʻzbek tilidagi toʻliq hujjatli film — 24 ta bob vaqt belgilari, sinxron matn va ulashish havolasi bilan.</p>
+          <p class="film-card__desc">Oʻzbek tilidagi toʻliq hujjatli film — 23 ta bob vaqt belgilari, sinxron matn va ulashish havolasi bilan.</p>
           <span class="film-card__cta">Oʻzbekcha tomosha qilish →</span>
         </div>
       </a>
@@ -5031,19 +5031,19 @@ function setLanguage(lang) {
   const heroFilmMeta = document.getElementById('heroFilmMeta');
   if (heroFilmBtn) {
     const filmCopy = {
-      en: { href: 'film/', label: 'Watch the Documentary', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      ru: { href: 'ru/film/', label: 'Смотреть документальный фильм', meta: 'Солнце на службе людям · 32:49 · RU · EN · UZ' },
-      uz: { href: 'uz/film/', label: 'Hujjatli filmni tomosha qilish', meta: 'Quyosh inson xizmatida · 35:48 · UZ · EN · RU' },
-      de: { href: 'film/', label: 'Dokumentarfilm ansehen', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      fr: { href: 'film/', label: 'Voir le documentaire', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      es: { href: 'film/', label: 'Ver el documental', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      it: { href: 'film/', label: 'Guarda il documentario', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      pt: { href: 'film/', label: 'Assistir ao documentário', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      tr: { href: 'film/', label: 'Belgeseli İzle', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      ar: { href: 'film/', label: 'شاهد الفيلم الوثائقي', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      zh: { href: 'film/', label: '观看纪录片', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      ja: { href: 'film/', label: 'ドキュメンタリーを観る', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' },
-      ko: { href: 'film/', label: '다큐멘터리 보기', meta: 'The Sun at Work · 30:29 · EN · RU · UZ' }
+      en: { href: 'film/', label: 'Watch the Documentary', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      ru: { href: 'ru/film/', label: 'Смотреть документальный фильм', meta: 'Солнце на службе человечества · 33:50 · RU · EN · UZ' },
+      uz: { href: 'uz/film/', label: 'Hujjatli filmni tomosha qilish', meta: 'Quyosh inson xizmatida · 36:50 · UZ · EN · RU' },
+      de: { href: 'film/', label: 'Dokumentarfilm ansehen', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      fr: { href: 'film/', label: 'Voir le documentaire', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      es: { href: 'film/', label: 'Ver el documental', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      it: { href: 'film/', label: 'Guarda il documentario', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      pt: { href: 'film/', label: 'Assistir ao documentário', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      tr: { href: 'film/', label: 'Belgeseli İzle', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      ar: { href: 'film/', label: 'شاهد الفيلم الوثائقي', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      zh: { href: 'film/', label: '观看纪录片', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      ja: { href: 'film/', label: 'ドキュメンタリーを観る', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' },
+      ko: { href: 'film/', label: '다큐멘터리 보기', meta: 'The Sun at Work · 31:28 · EN · RU · UZ' }
     };
     const fc = filmCopy[lang] || filmCopy.en;
     heroFilmBtn.setAttribute('href', fc.href);
