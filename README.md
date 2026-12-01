@@ -20,7 +20,10 @@ Over five decades, he supervised 54 doctoral dissertations, authored 4 monograph
 
 ```
 giyas-umarov.com/
-├── index.html                    # Main single-page memorial (13 languages via JS i18n)
+├── index.html                    # Main single-page memorial (13 languages via JS i18n) + Documentary section
+├── film/index.html               # English documentary watch page ("The Sun at Work", 31:28, synced transcript)
+├── ru/film/index.html            # Russian documentary watch page («Солнце на службе человечества», 33:50)
+├── uz/film/index.html            # Uzbek documentary watch page («Quyosh inson xizmatida», 36:50)
 ├── articles/                     # English article pages
 │   ├── nuclear-physics.html      #   Landau debate, beta-spectroscopy, plasma research
 │   ├── neutrino.html             #   The 1949 JETP paper — β-decay of RaE, neutrino mass
@@ -46,9 +49,13 @@ giyas-umarov.com/
 ├── js/articles.js                # Shared article JS (theme, mobile menu, scroll reveals)
 ├── assets/
 │   ├── docs/                     # PDF source documents (12 PDFs)
-│   └── img/neutrino/             # Original 1949 JETP article scans
+│   └── img/
+│       ├── archive/              # Primary DOE, NASA, FBIS, JSIR, and JETP document scans
+│       ├── neutrino/             # Original 1949 JETP article scans
+│       └── og-film-{en,ru,uz}.jpg # Documentary Open Graph & video poster cards
 ├── gallery/                      # Historical photographs
 ├── images/                       # Site images
+├── CHANGELOG.md                  # Release & revision history
 ├── llms.txt                      # AI agent overview (llmstxt.org spec)
 ├── llms-full.txt                 # AI agent full content
 ├── .well-known/ai-context.json   # Machine-readable structured data
@@ -56,10 +63,22 @@ giyas-umarov.com/
 ├── robots.txt                    # Search engine crawl directives + AI context pointers
 ├── sitemap.xml                   # XML sitemap with hreflang annotations
 ├── og-image.png                  # Open Graph social sharing image
-└── favicon.svg                   # Site favicon
+└── favicon.svg                   # Site favicon (+ favicon-32x32.png, apple-touch-icon.png)
 ```
 
-**105 pages total** — 1 homepage + 104 article pages (8 articles × 13 languages)
+**108 pages total** — 1 homepage + 104 article pages (8 articles × 13 languages) + 3 interactive documentary watch pages (EN / RU / UZ)
+
+## Documentary Film (EN · RU · UZ)
+
+Directed & produced by **Sanjar & Sardor Umarov**, built exclusively from primary scientific records (JETP 1949, UFN 1981, NASA TT F-16,155, U.S. DOE LBL-8431, NASA CR-168088, FBIS 1985) and unretouched family-archive photographs. All three 1920×1080 / 24 fps editions use locked static panels (zero zoom/pan jitter), story-aligned music cues with crossfades, and ElevenLabs v4 (`Sterling`) narration. Hosted via GitHub Release [`documentary-2026-11-30`](https://github.com/sardoru/giyas-umarov-memorial/releases/tag/documentary-2026-11-30):
+
+| Edition | Title | Runtime | Watch Page | Interactive Features |
+|---|---|---|---|---|
+| **English** | *The Sun at Work* | `31:28` | [`/film/`](https://giyas-umarov.com/film/) | 23 clickable chapters, word-by-word synced transcript, `?t=` share links |
+| **Russian** | *«Солнце на службе человечества»* | `33:50` | [`/ru/film/`](https://giyas-umarov.com/ru/film/) | 23 clickable chapters, word-by-word synced transcript, `?t=` share links |
+| **Uzbek** | *«Quyosh inson xizmatida»* | `36:50` | [`/uz/film/`](https://giyas-umarov.com/uz/film/) | 23 clickable chapters, word-by-word synced transcript, `?t=` share links |
+
+See [CHANGELOG.md](CHANGELOG.md) for the full revision history.
 
 ## Features
 
@@ -123,10 +142,11 @@ Every page includes professional SEO optimization:
 
 | Period | Role |
 |---|---|
-| 1946 | Studies at the Radium Institute, Leningrad (accepted by Academician Vavilov) |
-| 1949 | First Uzbek candidate of sciences in nuclear physics; debates Landau; returns to Tashkent |
+| 1946 | Arrives in Leningrad; unexpected encounter with newly elected USSR Academy of Sciences President S. I. Vavilov opens the door to the Radium Institute (V. G. Khlopin's laboratory; graduate advisor Corr. Member B. S. Dzhelepov) |
+| 1949 | First Uzbek candidate of sciences in nuclear physics; scientific discussion with Lev Landau; returns to Tashkent |
+| Early 1950s | Teaches physics at SazPI / TashPI (now Tashkent State Technical University, TTU) |
 | 1957 | Organizes Uzbek scientists at JINR Dubna (A. Abdurazakov, T. Islamov, F. Mukhtasimov); builds permanent-magnet beta-spectrograph |
-| 1958–1967 | Establishes high-temperature plasma lab in Tashkent under I.V. Kurchatov; patents 10 μs electrodynamic membrane valve (№ 128243, Aug 1, 1959); studies plasmoids & applied plasma physics through 1967 |
+| 1957–1967 | Following the 1954 launch of the first Soviet nuclear power plant, spends 1.5 years under I. V. Kurchatov researching controlled thermonuclear fusion; seeing fusion remains a distant prospect, returns to Tashkent and establishes the FTI high-temperature plasma lab (1958), patents 10 μs electrodynamic membrane valve (№ 128243, Aug 1, 1959), and publishes applied plasma work through 1967 |
 | 1960s | Organizes first Heliopolygon at FTI Tashkent; students establish regional heliopolygons in Bukhara (Prof. B. Ochilov) and Karshi (Prof. A. Vardiashvili) |
 | 1963 | Pivots to solar energy; founds Helio Department at FTI Tashkent |
 | 1965 | Founds *Heliotechnika* journal |
