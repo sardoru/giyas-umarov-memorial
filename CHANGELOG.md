@@ -2,6 +2,20 @@
 
 All notable updates to the multilingual memorial site and its three-language documentary film editions.
 
+## [2026-12-18] — Three Archival Photo Insertions Across EN/RU/UZ Editions (`documentary-2026-12-17`)
+
+### Documentary Film (EN · RU · UZ)
+- Added three verified archival photographs with exact on-screen captions in chronological caption-date order across all three language editions (preserving existing plates, original language narration, story-aligned music cues, and exact frame counts/runtimes: `31:28` EN, `33:50` RU, `36:50` UZ):
+  - **Mid-1960s (`s08`):** `Американский ученый с супругой в гостях у Умаровых (середина 1960х)`
+  - **Late-1960s (`s08`):** `Высокоточный параболоидный концентратор (конец 1960х, Гелиополигон)`
+  - **Early-1970s (`s09`):** `Умаров за работой в своем кабинете (начало 1970х)`
+- Preserved locked static 1920×1080 / 24 fps CFR panel framing (`native_photo_scale <= 1.0`, zero upscaling/cropping) and omitted unverified location/provenance labels.
+
+### Website (`giyas-umarov.com`)
+- Updated `film/index.html`, `ru/film/index.html`, and `uz/film/index.html` (`<source>`, `og:video`, JSON-LD `contentUrl` and `uploadDate`) to point to GitHub Release [`documentary-2026-12-17`](https://github.com/sardoru/giyas-umarov-memorial/releases/tag/documentary-2026-12-17) hosting all three revised 1080p MP4 editions.
+
+---
+
 ## [2026-11-30] — Archival Documentary Revision, Russian Retitle & Live Watch Pages (`documentary-2026-11-30`)
 
 ### Documentary Film (EN · RU · UZ)
